@@ -130,11 +130,11 @@ if (!globalThis.__WB_pmw) {
       <div class="footer-bottom">
         <p>&copy; 2026 Stanlice</p>
         <div class="payment-logos">
-          <img src="https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/american_express-12858714bc10cdf384b62b8f41d20f56d8c32c1b8fed98b662f2bfc158dcbcf0.svg" alt="AMEX" class="payment-icon">
-          <img src="https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/apple_pay-f6db0077dc7c325b436ecbdcf254239100b35b70b1663bc7523d7c424901fa09.svg" alt="Apple Pay" class="payment-icon">
-          <img src="https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/master-173035bc8124581983d4efa50cf8626e8553c2b311353fbf67485f9c1a2b88d1.svg" alt="Mastercard" class="payment-icon">
-          <img src="https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/paypal-49e4c1e03244b6d2de0d270ca0d22dd15da6e92cc7266e93eb43762df5aa355d.svg" alt="Paypal" class="payment-icon">
-          <img src="https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/visa-319d545c6fd255c9aad5eeaad21fd6f7f7b4fdbdb1a35ce83b89cca12a187f00.svg" alt="Visa" class="payment-icon">
+          <img src="https://cdn.jsdelivr.net/gh/ggeercy/stanlice/american_express-12858714bc10cdf384b62b8f41d20f56d8c32c1b8fed98b662f2bfc158dcbcf0.svg" alt="AMEX" class="payment-icon">
+          <img src="https://cdn.jsdelivr.net/gh/ggeercy/stanlice/apple_pay-f6db0077dc7c325b436ecbdcf254239100b35b70b1663bc7523d7c424901fa09.svg" alt="Apple Pay" class="payment-icon">
+          <img src="https://cdn.jsdelivr.net/gh/ggeercy/stanlice/master-173035bc8124581983d4efa50cf8626e8553c2b311353fbf67485f9c1a2b88d1.svg" alt="Mastercard" class="payment-icon">
+          <img src="https://cdn.jsdelivr.net/gh/ggeercy/stanlice/paypal-49e4c1e03244b6d2de0d270ca0d22dd15da6e92cc7266e93eb43762df5aa355d.svg" alt="Paypal" class="payment-icon">
+          <img src="https://cdn.jsdelivr.net/gh/ggeercy/stanlice/visa-319d545c6fd255c9aad5eeaad21fd6f7f7b4fdbdb1a35ce83b89cca12a187f00.svg" alt="Visa" class="payment-icon">
         </div>
       </div>
     </div>
