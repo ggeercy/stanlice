@@ -42,15 +42,15 @@ if (!globalThis.__WB_pmw) {
       </div>
     </div>
     <nav class="main-nav">
-      <a href="${basePath}index.html" style="text-decoration: none; display: inline-block; margin-bottom: 1rem;"><img src="https://cdn.jsdelivr.net/gh/ggeercy/stanlice/327188504_716514050064223_4409223823319238672_n.jpg" alt="Stanlice" style="height: 50px; display: block; margin: 0 auto;"></a>
+      <a href="index.html" style="text-decoration: none; display: inline-block; margin-bottom: 1rem;"><img src="https://cdn.jsdelivr.net/gh/ggeercy/stanlice/327188504_716514050064223_4409223823319238672_n.jpg" alt="Stanlice" style="height: 50px; display: block; margin: 0 auto;"></a>
       <ul class="nav-links">
-        <li><a href="${basePath}category/new-in/">NEW IN</a></li>
-        <li><a href="${basePath}category/bikini/">BIKINI</a></li>
-        <li><a href="${basePath}category/one-piece/">ONE PIECE</a></li>
-        <li><a href="${basePath}category/all-swimwear/">ALL SWIMWEAR</a></li>
-        <li><a href="${basePath}category/clothing/">CLOTHING</a></li>
-        <li><a href="${basePath}category/accessories/">ACCESSORIES</a></li>
-        <li><a href="${basePath}reviews.html">REVIEWS</a></li>
+        <li><a href="category/new-in/">NEW IN</a></li>
+        <li><a href="category/bikini/">BIKINI</a></li>
+        <li><a href="category/one-piece/">ONE PIECE</a></li>
+        <li><a href="category/all-swimwear/">ALL SWIMWEAR</a></li>
+        <li><a href="category/clothing/">CLOTHING</a></li>
+        <li><a href="category/accessories/">ACCESSORIES</a></li>
+        <li><a href="reviews.html">REVIEWS</a></li>
       </ul>
     </nav>
 `;
@@ -92,28 +92,28 @@ if (!globalThis.__WB_pmw) {
         <div class="footer-col">
           <h4>HELP</h4>
           <ul>
-            <li><a href="${basePath}blogs/news/">Blog</a></li>
-            <li><a href="${basePath}pages/contact-us/">Contact us</a></li>
-            <li><a href="${basePath}pages/track-order/">Track order</a></li>
-            <li><a href="${basePath}pages/shipping-information/">Shipping Information</a></li>
-            <li><a href="${basePath}pages/sizing-chart/">Sizing Chart</a></li>
-            <li><a href="${basePath}pages/privacy-policy/">Privacy Policy</a></li>
-            <li><a href="${basePath}pages/terms-of-service/">Terms of Service</a></li>
-            <li><a href="${basePath}pages/returns/">Returns</a></li>
-            <li><a href="${basePath}pages/cookies/">Cookies</a></li>
-            <li><a href="${basePath}apps/trackingmor/">BEST WAY TO TRACK YOUR ORDER</a></li>
+            <li><a href="blogs/news/">Blog</a></li>
+            <li><a href="pages/contact-us/">Contact us</a></li>
+            <li><a href="pages/track-order/">Track order</a></li>
+            <li><a href="pages/shipping-information/">Shipping Information</a></li>
+            <li><a href="pages/sizing-chart/">Sizing Chart</a></li>
+            <li><a href="pages/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="pages/terms-of-service/">Terms of Service</a></li>
+            <li><a href="pages/returns/">Returns</a></li>
+            <li><a href="pages/cookies/">Cookies</a></li>
+            <li><a href="apps/trackingmor/">BEST WAY TO TRACK YOUR ORDER</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>SHOP NOW</h4>
           <ul>
-            <li><a href="${basePath}category/new-in/">NEW IN</a></li>
-            <li><a href="${basePath}category/bikini/">BIKINI</a></li>
-            <li><a href="${basePath}category/one-piece/">ONE PIECE</a></li>
-            <li><a href="${basePath}category/all-swimwear/">ALL SWIMWEAR</a></li>
-            <li><a href="${basePath}category/clothing/">CLOTHING</a></li>
-            <li><a href="${basePath}category/accessories/">ACCESSORIES</a></li>
-            <li><a href="${basePath}reviews.html">REVIEWS</a></li>
+            <li><a href="category/new-in/">NEW IN</a></li>
+            <li><a href="category/bikini/">BIKINI</a></li>
+            <li><a href="category/one-piece/">ONE PIECE</a></li>
+            <li><a href="category/all-swimwear/">ALL SWIMWEAR</a></li>
+            <li><a href="category/clothing/">CLOTHING</a></li>
+            <li><a href="category/accessories/">ACCESSORIES</a></li>
+            <li><a href="reviews.html">REVIEWS</a></li>
           </ul>
         </div>
         <div class="footer-col">
