@@ -2,7 +2,7 @@
 :root {
   --primary-color: #000000;
   --secondary-color: #ffffff;
-  --accent-color: #C99A8C; /* Muted rose-tan */
+  --accent-color: #c99a8c; /* Muted rose-tan */
   --text-gray: #666666;
   --light-bg: #f9f9f9;
   --font-main: 'Inter', 'Helvetica Neue', Arial, sans-serif;
@@ -129,7 +129,8 @@ ul {
   transition: width 0.3s ease;
 }
 
-.nav-links li a:hover::after, .nav-links li a.active::after {
+.nav-links li a:hover::after,
+.nav-links li a.active::after {
   width: 100%;
 }
 
@@ -137,7 +138,7 @@ ul {
 .hero {
   position: relative;
   height: 80vh;
-  background: url('/web/20260918052624im_/https://www.stanlice.com/assets/new-in.jpg?v=2');
+  background: url('https://cdn.jsdelivr.net/gh/ggeercy/stanlice/new-in.jpg');
   background-size: cover;
   background-position: center;
   display: flex;
@@ -151,7 +152,7 @@ ul {
   color: transparent;
   font-weight: 900;
   letter-spacing: 5px;
-  text-shadow: 0px 0px 20px rgba(255,255,255,0.5);
+  text-shadow: 0px 0px 20px rgba(255, 255, 255, 0.5);
 }
 
 /* --- CATEGORY BLOCKS (Homepage) --- */
@@ -383,14 +384,18 @@ ul {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  background: rgba(255,255,255,0.7);
+  background: rgba(255, 255, 255, 0.7);
   border: none;
   font-size: 2rem;
   padding: 1rem;
   cursor: pointer;
 }
-.nav-chevron.left { left: 0; }
-.nav-chevron.right { right: 0; }
+.nav-chevron.left {
+  left: 0;
+}
+.nav-chevron.right {
+  right: 0;
+}
 
 .thumbnail-strip {
   display: flex;
@@ -406,7 +411,8 @@ ul {
   transition: opacity 0.3s;
 }
 
-.thumbnail-strip img:hover, .thumbnail-strip img.active {
+.thumbnail-strip img:hover,
+.thumbnail-strip img.active {
   opacity: 1;
   border: 2px solid var(--primary-color);
 }
@@ -515,7 +521,8 @@ details p {
   font-weight: bold;
 }
 
-.form-group input, .form-group textarea {
+.form-group input,
+.form-group textarea {
   padding: 0.8rem;
   border: 1px solid #ccc;
   font-family: inherit;
@@ -547,7 +554,7 @@ details p {
   font-size: 1rem;
 }
 .red-text {
-  color: #FF0000;
+  color: #ff0000;
   font-weight: bold;
 }
 
@@ -601,8 +608,12 @@ details p {
 .perks-bar > div:last-child {
   border-right: none;
 }
-.perks-bar h4 { margin-bottom: 0.5rem; }
-.perks-bar p { color: var(--text-gray); }
+.perks-bar h4 {
+  margin-bottom: 0.5rem;
+}
+.perks-bar p {
+  color: var(--text-gray);
+}
 
 .main-footer {
   background: var(--primary-color);

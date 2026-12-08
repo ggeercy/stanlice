@@ -1,15 +1,31 @@
-var _____WB$wombat$assign$function_____=function(name){return (globalThis._wb_wombat && globalThis._wb_wombat.local_init && globalThis._wb_wombat.local_init(name))||globalThis[name];};if(!globalThis.__WB_pmw){globalThis.__WB_pmw=function(obj){this.__WB_source=obj;return this;}}{
-let window = _____WB$wombat$assign$function_____("window");
-let self = _____WB$wombat$assign$function_____("self");
-let document = _____WB$wombat$assign$function_____("document");
-let location = _____WB$wombat$assign$function_____("location");
-let top = _____WB$wombat$assign$function_____("top");
-let parent = _____WB$wombat$assign$function_____("parent");
-let frames = _____WB$wombat$assign$function_____("frames");
-let opener = _____WB$wombat$assign$function_____("opener");
-const basePath = (window.location.pathname.includes('/collections/') || window.location.pathname.includes('/category/') || window.location.pathname.includes('/blogs/') || window.location.pathname.includes('/apps/') || window.location.pathname.includes('/pages/')) ? '../../' : './';
+var _____WB$wombat$assign$function_____ = function (name) {
+  return (globalThis._wb_wombat && globalThis._wb_wombat.local_init && globalThis._wb_wombat.local_init(name)) || globalThis[name];
+};
+if (!globalThis.__WB_pmw) {
+  globalThis.__WB_pmw = function (obj) {
+    this.__WB_source = obj;
+    return this;
+  };
+}
+{
+  let window = _____WB$wombat$assign$function_____('window');
+  let self = _____WB$wombat$assign$function_____('self');
+  let document = _____WB$wombat$assign$function_____('document');
+  let location = _____WB$wombat$assign$function_____('location');
+  let top = _____WB$wombat$assign$function_____('top');
+  let parent = _____WB$wombat$assign$function_____('parent');
+  let frames = _____WB$wombat$assign$function_____('frames');
+  let opener = _____WB$wombat$assign$function_____('opener');
+  const basePath =
+    window.location.pathname.includes('/collections/') ||
+    window.location.pathname.includes('/category/') ||
+    window.location.pathname.includes('/blogs/') ||
+    window.location.pathname.includes('/apps/') ||
+    window.location.pathname.includes('/pages/')
+      ? '../../'
+      : './';
 
-const headerHTML = `
+  const headerHTML = `
     <div class="announcement-bar">
       <div></div> <!-- Spacer -->
       <div class="announcement-text">SUMMER SALE: 50% OFF</div>
@@ -39,7 +55,7 @@ const headerHTML = `
     </nav>
 `;
 
-const footerHTML = `
+  const footerHTML = `
     <div class="stay-in-loop">
       <h2>STAY IN THE LOOP!</h2>
       <p style="font-size: 0.8rem; text-transform: uppercase;">Be The First To Know About The Latest Deals, Secret Sales, Style Updates & More!</p>
@@ -112,30 +128,29 @@ const footerHTML = `
       </div>
       
       <div class="footer-bottom">
-        <p>&copy; 2024 Stanlice</p>
+        <p>&copy; 2026 Stanlice</p>
         <div class="payment-logos">
-          <img src="https://web.archive.org/web/20260918052623/https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/american_express-12858714bc10cdf384b62b8f41d20f56d8c32c1b8fed98b662f2bfc158dcbcf0.svg" alt="AMEX" class="payment-icon">
-          <img src="https://web.archive.org/web/20260918052623/https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/apple_pay-f6db0077dc7c325b436ecbdcf254239100b35b70b1663bc7523d7c424901fa09.svg" alt="Apple Pay" class="payment-icon">
-          <img src="https://web.archive.org/web/20260918052623/https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/master-173035bc8124581983d4efa50cf8626e8553c2b311353fbf67485f9c1a2b88d1.svg" alt="Mastercard" class="payment-icon">
-          <img src="https://web.archive.org/web/20260918052623/https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/paypal-49e4c1e03244b6d2de0d270ca0d22dd15da6e92cc7266e93eb43762df5aa355d.svg" alt="Paypal" class="payment-icon">
-          <img src="https://web.archive.org/web/20260918052623/https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/visa-319d545c6fd255c9aad5eeaad21fd6f7f7b4fdbdb1a35ce83b89cca12a187f00.svg" alt="Visa" class="payment-icon">
+          <img src="https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/american_express-12858714bc10cdf384b62b8f41d20f56d8c32c1b8fed98b662f2bfc158dcbcf0.svg" alt="AMEX" class="payment-icon">
+          <img src="https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/apple_pay-f6db0077dc7c325b436ecbdcf254239100b35b70b1663bc7523d7c424901fa09.svg" alt="Apple Pay" class="payment-icon">
+          <img src="https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/master-173035bc8124581983d4efa50cf8626e8553c2b311353fbf67485f9c1a2b88d1.svg" alt="Mastercard" class="payment-icon">
+          <img src="https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/paypal-49e4c1e03244b6d2de0d270ca0d22dd15da6e92cc7266e93eb43762df5aa355d.svg" alt="Paypal" class="payment-icon">
+          <img src="https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/visa-319d545c6fd255c9aad5eeaad21fd6f7f7b4fdbdb1a35ce83b89cca12a187f00.svg" alt="Visa" class="payment-icon">
         </div>
       </div>
     </div>
 `;
 
-// Inject automatically immediately
-const header = document.querySelector("header");
-const footer = document.querySelector("footer");
+  // Inject automatically immediately
+  const header = document.querySelector('header');
+  const footer = document.querySelector('footer');
 
-if (header && !header.querySelector(".main-nav")) {
-  header.innerHTML = headerHTML + header.innerHTML;
-}
+  if (header && !header.querySelector('.main-nav')) {
+    header.innerHTML = headerHTML + header.innerHTML;
+  }
 
-if (footer && !footer.querySelector(".main-footer")) {
-  footer.innerHTML = footerHTML + footer.innerHTML;
-}
-
+  if (footer && !footer.querySelector('.main-footer')) {
+    footer.innerHTML = footerHTML + footer.innerHTML;
+  }
 }
 
 /*
