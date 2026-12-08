@@ -32,17 +32,17 @@ if (!globalThis.__WB_pmw) {
       <div class="header-utilities" style="display: flex; align-items: center;">
         <a href="#" id="search-trigger" style="text-decoration: none; color: inherit; display: flex; align-items: center; margin-right: 15px; font-size: 0.8rem; font-weight: bold; text-transform: uppercase;">
           <span style="margin-right: 5px;">Search</span>
-          <img src="${basePath}assets/search.png" alt="Search" style="height: 18px;">
+          <img src="https://cdn.jsdelivr.net/gh/ggeercy/stanlice/search.jpg" alt="Search" style="height: 18px;">
         </a>
         <a href="#" id="cart-trigger" class="cart-icon" style="text-decoration: none; color: inherit; display: flex; align-items: center; font-size: 0.8rem; font-weight: bold; text-transform: uppercase;">
           <span style="margin-right: 5px;">Your Cart</span>
-          <img src="${basePath}assets/cart.png" alt="Cart" style="height: 20px; margin-right: 5px;">
+          <img src="https://cdn.jsdelivr.net/gh/ggeercy/stanlice/shopping-cart--v2.jpg" alt="Cart" style="height: 20px; margin-right: 5px;">
           <span class="cart-count">0</span>
         </a>
       </div>
     </div>
     <nav class="main-nav">
-      <a href="${basePath}index.html" style="text-decoration: none; display: inline-block; margin-bottom: 1rem;"><img src="${basePath}assets/stanlie.png" alt="Stanlice" style="height: 50px; display: block; margin: 0 auto;"></a>
+      <a href="${basePath}index.html" style="text-decoration: none; display: inline-block; margin-bottom: 1rem;"><img src="https://cdn.jsdelivr.net/gh/ggeercy/stanlice/327188504_716514050064223_4409223823319238672_n.jpg" alt="Stanlice" style="height: 50px; display: block; margin: 0 auto;"></a>
       <ul class="nav-links">
         <li><a href="${basePath}category/new-in/">NEW IN</a></li>
         <li><a href="${basePath}category/bikini/">BIKINI</a></li>
